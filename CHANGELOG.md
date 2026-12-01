@@ -1,3 +1,9 @@
+## v1.2.6
+
+- Bug-fix: was not applying 'non-attending registrant' role.
+- Convert to PHP short array syntax
+
+
 ## v1.2.5
 
 - Indicate support for civicrm 6.x
