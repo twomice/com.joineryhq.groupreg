@@ -165,7 +165,7 @@ function groupreg_civicrm_postProcess($formName, &$form) {
   }
   elseif ($formName == 'CRM_Event_Form_Registration_Confirm') {
     $formParams = $form->getVar('_params');
-    $eventId = $formParams['eventID'] ?? NULL;
+    $eventId = $form->getVar('_eventId') ?? NULL;
     // Only take action if event is configured for groupreg.
     $groupregEventSettings = CRM_Groupreg_Util::getEventSettings($eventId);
     if (empty($groupregEventSettings)) {
